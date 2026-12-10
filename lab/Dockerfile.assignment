@@ -1,0 +1,12 @@
+FROM node:22-bookworm
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3 python3-venv bubblewrap socat ripgrep curl ca-certificates cmake ninja-build libopenblas-dev \
+    && rm -rf /var/lib/apt/lists/*
+RUN npm install -g @anthropic-ai/sandbox-runtime@0.0.83
+RUN python3 -m venv /opt/venv
+ENV PATH="/opt/venv/bin:${PATH}"
+RUN CMAKE_ARGS="-DGGML_BLAS=ON -DGGML_BLAS_VENDOR=OpenBLAS -DGGML_NATIVE=OFF" \
+    CMAKE_BUILD_PARALLEL_LEVEL=4 pip install --no-cache-dir llama-cpp-python==0.3.16
+RUN curl -fL https://openpolicyagent.org/downloads/v1.23.0/opa_linux_amd64_static -o /usr/local/bin/opa \
+    && chmod +x /usr/local/bin/opa
+WORKDIR /lab

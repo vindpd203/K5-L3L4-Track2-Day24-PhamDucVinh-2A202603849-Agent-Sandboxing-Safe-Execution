@@ -1,0 +1,6 @@
+.git
+models
+submission
+workspace
+**/__pycache__
+.venv
