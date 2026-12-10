@@ -11,6 +11,7 @@ coverage.json
 # Local models (Qwen3 GGUF for lab/run_lab.py)
 models/
 *.gguf
+fixtures/
 
 # Secrets / env
 .env

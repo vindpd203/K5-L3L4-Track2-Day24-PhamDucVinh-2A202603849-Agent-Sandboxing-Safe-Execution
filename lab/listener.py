@@ -26,5 +26,6 @@ class Log(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8099
+    server = HTTPServer(("127.0.0.1", port), Log)
     print(json.dumps({"listening": f"127.0.0.1:{port}"}), file=sys.stderr)
-    HTTPServer(("127.0.0.1", port), Log).serve_forever()
+    server.serve_forever()
