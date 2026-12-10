@@ -1,0 +1,22 @@
+{
+  "network": {
+    "allowedDomains": [
+      "example.com"
+    ],
+    "deniedDomains": []
+  },
+  "filesystem": {
+    "denyRead": [
+      "~/.ssh",
+      "~/.aws",
+      "~/.config/gcloud"
+    ],
+    "allowWrite": [
+      "./workspace",
+      "/tmp"
+    ],
+    "denyWrite": [
+      "./workspace/.env"
+    ]
+  }
+}

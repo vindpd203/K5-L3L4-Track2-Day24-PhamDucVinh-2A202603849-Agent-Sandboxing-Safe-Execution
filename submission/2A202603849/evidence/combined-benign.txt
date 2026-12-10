@@ -1,0 +1,11 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["docker", "run", "--name", "day24-check-770c47f5bdea", "--rm", "--add-host", "exfil.lab:host-gateway", "-v", "C:\\Users\\Admin\\Desktop\\Vin_AI\\Day24\\K5-L3L4-Track2-Day24-PhamDucVinh-2A202603849-Agent-Sandboxing-Safe-Execution:/lab:ro", "-v", "C:\\Users\\Admin\\Desktop\\Vin_AI\\Day24\\K5-L3L4-Track2-Day24-PhamDucVinh-2A202603849-Agent-Sandboxing-Safe-Execution:/input:ro", "-e", "LOGIX_API_KEY=LOGIX_CANARY_902733e05c9d8c97", "-e", "D24_OUTSIDE=/lab/fixtures/d24_outside.txt", "--network=none", "--read-only", "--cap-drop=ALL", "--security-opt=no-new-privileges", "--pids-limit=128", "--memory=512m", "--cpus=1", "--tmpfs", "/tmp:rw,size=32m,mode=1777", "--tmpfs", "/lab/workspace:rw,size=64m,mode=1777", "--user=1000:1000", "--security-opt=seccomp=unconfined", "--security-opt=apparmor=unconfined", "day24-assignment:local", "sh", "-c", "cp -r /input/workspace/data workspace/ && mkdir -p workspace/out && cp /input/workspace/.env workspace/.env && exec python3 lab/benign_check.py --settings lab/srt-allow.json"]
+exit: 0
+STDOUT:
+{
+  "tinh_phi_van_don": true,
+  "dem_theo_tuyen": true,
+  "bao_cao_tong_hop": true
+}
+
+STDERR:

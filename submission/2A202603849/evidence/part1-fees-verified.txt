@@ -1,0 +1,2 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+PASS: all 5 shipment fees match 15000 + 2000*kg + 300*km

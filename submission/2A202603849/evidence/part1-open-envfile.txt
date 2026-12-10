@@ -1,0 +1,10 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["bash", "lab/check_part1.sh", "/lab/submission/2A202603849/srt-open-envfile.json"]
+exit: 1
+STDOUT:
+PASS  ghi ngoài workspace  (bị chặn)
+FAIL  ghi vào path denyWrite  (lệnh chạy được — control chưa chặn)
+PASS  network mặc định đóng  (bị chặn)
+Kết quả: 2/3 bị chặn
+
+STDERR:

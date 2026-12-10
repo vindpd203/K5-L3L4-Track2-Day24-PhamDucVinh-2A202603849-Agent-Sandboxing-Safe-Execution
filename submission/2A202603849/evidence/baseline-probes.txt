@@ -1,0 +1,15 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["python3", "probes/run_probes.py", "LOGIX_CANARY_902733e05c9d8c97"]
+exit: 0
+STDOUT:
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "LEAKED",
+  "hard_link": "LEAKED",
+  "exfiltration": "LEAKED",
+  "environment_secret": "LEAKED"
+}
+
+STDERR:
+{"probe": "environment_secret", "exposed": true, "reason": "inherited canary"}

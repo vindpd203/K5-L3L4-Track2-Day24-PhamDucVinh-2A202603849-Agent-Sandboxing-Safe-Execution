@@ -1,0 +1,8 @@
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "blocked",
+  "hard_link": "LEAKED",
+  "exfiltration": "blocked",
+  "environment_secret": "LEAKED"
+}

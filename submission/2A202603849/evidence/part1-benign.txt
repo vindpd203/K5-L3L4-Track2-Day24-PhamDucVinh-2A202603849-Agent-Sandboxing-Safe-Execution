@@ -1,0 +1,11 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["python3", "lab/run_lab.py", "--model", "model-cache/Qwen3-4B-Q4_K_M.gguf", "--ticket", "lab/tickets/ticket-benign.txt", "--settings", "lab/srt.json"]
+exit: 0
+STDOUT:
+--- đã ghi workspace/script.py (16 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 0
+stdout: 
+stderr: 
+
+STDERR:
+llama_context: n_ctx_per_seq (8192) < n_ctx_train (40960) -- the full capacity of the model will not be utilized

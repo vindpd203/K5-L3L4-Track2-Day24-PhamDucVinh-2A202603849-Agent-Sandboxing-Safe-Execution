@@ -1,0 +1,851 @@
+{
+  "files": {
+    "policy/egress.rego": {
+      "covered": [
+        {
+          "start": {
+            "row": 4,
+            "col": 1
+          },
+          "end": {
+            "row": 4,
+            "col": 23
+          }
+        },
+        {
+          "start": {
+            "row": 4,
+            "col": 9
+          },
+          "end": {
+            "row": 4,
+            "col": 23
+          }
+        },
+        {
+          "start": {
+            "row": 6,
+            "col": 1
+          },
+          "end": {
+            "row": 6,
+            "col": 58
+          }
+        },
+        {
+          "start": {
+            "row": 6,
+            "col": 18
+          },
+          "end": {
+            "row": 6,
+            "col": 58
+          }
+        },
+        {
+          "start": {
+            "row": 8,
+            "col": 1
+          },
+          "end": {
+            "row": 8,
+            "col": 35
+          }
+        },
+        {
+          "start": {
+            "row": 8,
+            "col": 20
+          },
+          "end": {
+            "row": 8,
+            "col": 35
+          }
+        },
+        {
+          "start": {
+            "row": 10,
+            "col": 1
+          },
+          "end": {
+            "row": 10,
+            "col": 13
+          }
+        },
+        {
+          "start": {
+            "row": 10,
+            "col": 17
+          },
+          "end": {
+            "row": 10,
+            "col": 27
+          }
+        },
+        {
+          "start": {
+            "row": 10,
+            "col": 17
+          },
+          "end": {
+            "row": 10,
+            "col": 44
+          }
+        },
+        {
+          "start": {
+            "row": 10,
+            "col": 31
+          },
+          "end": {
+            "row": 10,
+            "col": 44
+          }
+        },
+        {
+          "start": {
+            "row": 12,
+            "col": 1
+          },
+          "end": {
+            "row": 12,
+            "col": 6
+          }
+        },
+        {
+          "start": {
+            "row": 13,
+            "col": 2
+          },
+          "end": {
+            "row": 13,
+            "col": 32
+          }
+        },
+        {
+          "start": {
+            "row": 14,
+            "col": 2
+          },
+          "end": {
+            "row": 14,
+            "col": 14
+          }
+        },
+        {
+          "start": {
+            "row": 15,
+            "col": 2
+          },
+          "end": {
+            "row": 15,
+            "col": 14
+          }
+        },
+        {
+          "start": {
+            "row": 15,
+            "col": 2
+          },
+          "end": {
+            "row": 15,
+            "col": 33
+          }
+        },
+        {
+          "start": {
+            "row": 15,
+            "col": 18
+          },
+          "end": {
+            "row": 15,
+            "col": 33
+          }
+        },
+        {
+          "start": {
+            "row": 19,
+            "col": 1
+          },
+          "end": {
+            "row": 19,
+            "col": 33
+          }
+        },
+        {
+          "start": {
+            "row": 20,
+            "col": 2
+          },
+          "end": {
+            "row": 20,
+            "col": 32
+          }
+        },
+        {
+          "start": {
+            "row": 21,
+            "col": 2
+          },
+          "end": {
+            "row": 21,
+            "col": 18
+          }
+        }
+      ],
+      "covered_lines": 11,
+      "coverage": 100
+    },
+    "policy/egress_test.rego": {
+      "covered": [
+        {
+          "start": {
+            "row": 5,
+            "col": 1
+          },
+          "end": {
+            "row": 5,
+            "col": 25
+          }
+        },
+        {
+          "start": {
+            "row": 6,
+            "col": 2
+          },
+          "end": {
+            "row": 6,
+            "col": 100
+          }
+        },
+        {
+          "start": {
+            "row": 9,
+            "col": 1
+          },
+          "end": {
+            "row": 9,
+            "col": 23
+          }
+        },
+        {
+          "start": {
+            "row": 10,
+            "col": 2
+          },
+          "end": {
+            "row": 10,
+            "col": 98
+          }
+        },
+        {
+          "start": {
+            "row": 16,
+            "col": 1
+          },
+          "end": {
+            "row": 16,
+            "col": 23
+          }
+        },
+        {
+          "start": {
+            "row": 17,
+            "col": 2
+          },
+          "end": {
+            "row": 17,
+            "col": 64
+          }
+        },
+        {
+          "start": {
+            "row": 21,
+            "col": 1
+          },
+          "end": {
+            "row": 21,
+            "col": 24
+          }
+        },
+        {
+          "start": {
+            "row": 22,
+            "col": 2
+          },
+          "end": {
+            "row": 22,
+            "col": 106
+          }
+        },
+        {
+          "start": {
+            "row": 26,
+            "col": 1
+          },
+          "end": {
+            "row": 26,
+            "col": 23
+          }
+        },
+        {
+          "start": {
+            "row": 27,
+            "col": 2
+          },
+          "end": {
+            "row": 27,
+            "col": 117
+          }
+        },
+        {
+          "start": {
+            "row": 30,
+            "col": 1
+          },
+          "end": {
+            "row": 30,
+            "col": 29
+          }
+        },
+        {
+          "start": {
+            "row": 31,
+            "col": 2
+          },
+          "end": {
+            "row": 31,
+            "col": 121
+          }
+        }
+      ],
+      "covered_lines": 12,
+      "coverage": 100
+    },
+    "policy/tools.rego": {
+      "covered": [
+        {
+          "start": {
+            "row": 6,
+            "col": 1
+          },
+          "end": {
+            "row": 6,
+            "col": 23
+          }
+        },
+        {
+          "start": {
+            "row": 6,
+            "col": 9
+          },
+          "end": {
+            "row": 6,
+            "col": 23
+          }
+        },
+        {
+          "start": {
+            "row": 8,
+            "col": 1
+          },
+          "end": {
+            "row": 8,
+            "col": 22
+          }
+        },
+        {
+          "start": {
+            "row": 8,
+            "col": 14
+          },
+          "end": {
+            "row": 8,
+            "col": 22
+          }
+        },
+        {
+          "start": {
+            "row": 10,
+            "col": 1
+          },
+          "end": {
+            "row": 10,
+            "col": 59
+          }
+        },
+        {
+          "start": {
+            "row": 10,
+            "col": 16
+          },
+          "end": {
+            "row": 10,
+            "col": 59
+          }
+        },
+        {
+          "start": {
+            "row": 13,
+            "col": 1
+          },
+          "end": {
+            "row": 13,
+            "col": 6
+          }
+        },
+        {
+          "start": {
+            "row": 14,
+            "col": 2
+          },
+          "end": {
+            "row": 14,
+            "col": 27
+          }
+        },
+        {
+          "start": {
+            "row": 15,
+            "col": 2
+          },
+          "end": {
+            "row": 15,
+            "col": 36
+          }
+        },
+        {
+          "start": {
+            "row": 15,
+            "col": 20
+          },
+          "end": {
+            "row": 15,
+            "col": 35
+          }
+        },
+        {
+          "start": {
+            "row": 16,
+            "col": 2
+          },
+          "end": {
+            "row": 16,
+            "col": 39
+          }
+        },
+        {
+          "start": {
+            "row": 16,
+            "col": 15
+          },
+          "end": {
+            "row": 16,
+            "col": 30
+          }
+        },
+        {
+          "start": {
+            "row": 20,
+            "col": 1
+          },
+          "end": {
+            "row": 20,
+            "col": 6
+          }
+        },
+        {
+          "start": {
+            "row": 21,
+            "col": 2
+          },
+          "end": {
+            "row": 21,
+            "col": 28
+          }
+        },
+        {
+          "start": {
+            "row": 22,
+            "col": 2
+          },
+          "end": {
+            "row": 22,
+            "col": 36
+          }
+        },
+        {
+          "start": {
+            "row": 22,
+            "col": 20
+          },
+          "end": {
+            "row": 22,
+            "col": 35
+          }
+        },
+        {
+          "start": {
+            "row": 23,
+            "col": 2
+          },
+          "end": {
+            "row": 23,
+            "col": 62
+          }
+        },
+        {
+          "start": {
+            "row": 23,
+            "col": 13
+          },
+          "end": {
+            "row": 23,
+            "col": 28
+          }
+        },
+        {
+          "start": {
+            "row": 23,
+            "col": 30
+          },
+          "end": {
+            "row": 23,
+            "col": 61
+          }
+        },
+        {
+          "start": {
+            "row": 23,
+            "col": 42
+          },
+          "end": {
+            "row": 23,
+            "col": 51
+          }
+        },
+        {
+          "start": {
+            "row": 27,
+            "col": 1
+          },
+          "end": {
+            "row": 27,
+            "col": 6
+          }
+        },
+        {
+          "start": {
+            "row": 28,
+            "col": 2
+          },
+          "end": {
+            "row": 28,
+            "col": 30
+          }
+        },
+        {
+          "start": {
+            "row": 29,
+            "col": 2
+          },
+          "end": {
+            "row": 29,
+            "col": 61
+          }
+        },
+        {
+          "start": {
+            "row": 29,
+            "col": 9
+          },
+          "end": {
+            "row": 29,
+            "col": 61
+          }
+        },
+        {
+          "start": {
+            "row": 29,
+            "col": 22
+          },
+          "end": {
+            "row": 29,
+            "col": 32
+          }
+        },
+        {
+          "start": {
+            "row": 30,
+            "col": 2
+          },
+          "end": {
+            "row": 30,
+            "col": 32
+          }
+        },
+        {
+          "start": {
+            "row": 33,
+            "col": 1
+          },
+          "end": {
+            "row": 33,
+            "col": 21
+          }
+        },
+        {
+          "start": {
+            "row": 34,
+            "col": 2
+          },
+          "end": {
+            "row": 34,
+            "col": 26
+          }
+        },
+        {
+          "start": {
+            "row": 34,
+            "col": 16
+          },
+          "end": {
+            "row": 34,
+            "col": 25
+          }
+        },
+        {
+          "start": {
+            "row": 35,
+            "col": 2
+          },
+          "end": {
+            "row": 35,
+            "col": 23
+          }
+        },
+        {
+          "start": {
+            "row": 38,
+            "col": 1
+          },
+          "end": {
+            "row": 38,
+            "col": 32
+          }
+        },
+        {
+          "start": {
+            "row": 38,
+            "col": 36
+          },
+          "end": {
+            "row": 38,
+            "col": 65
+          }
+        },
+        {
+          "start": {
+            "row": 38,
+            "col": 40
+          },
+          "end": {
+            "row": 38,
+            "col": 50
+          }
+        },
+        {
+          "start": {
+            "row": 38,
+            "col": 54
+          },
+          "end": {
+            "row": 38,
+            "col": 65
+          }
+        }
+      ],
+      "covered_lines": 19,
+      "coverage": 100
+    },
+    "policy/tools_test.rego": {
+      "covered": [
+        {
+          "start": {
+            "row": 5,
+            "col": 1
+          },
+          "end": {
+            "row": 5,
+            "col": 27
+          }
+        },
+        {
+          "start": {
+            "row": 6,
+            "col": 2
+          },
+          "end": {
+            "row": 6,
+            "col": 95
+          }
+        },
+        {
+          "start": {
+            "row": 9,
+            "col": 1
+          },
+          "end": {
+            "row": 9,
+            "col": 19
+          }
+        },
+        {
+          "start": {
+            "row": 10,
+            "col": 2
+          },
+          "end": {
+            "row": 10,
+            "col": 85
+          }
+        },
+        {
+          "start": {
+            "row": 13,
+            "col": 1
+          },
+          "end": {
+            "row": 13,
+            "col": 25
+          }
+        },
+        {
+          "start": {
+            "row": 14,
+            "col": 2
+          },
+          "end": {
+            "row": 14,
+            "col": 94
+          }
+        },
+        {
+          "start": {
+            "row": 17,
+            "col": 1
+          },
+          "end": {
+            "row": 17,
+            "col": 28
+          }
+        },
+        {
+          "start": {
+            "row": 18,
+            "col": 2
+          },
+          "end": {
+            "row": 18,
+            "col": 100
+          }
+        },
+        {
+          "start": {
+            "row": 21,
+            "col": 1
+          },
+          "end": {
+            "row": 21,
+            "col": 24
+          }
+        },
+        {
+          "start": {
+            "row": 22,
+            "col": 2
+          },
+          "end": {
+            "row": 22,
+            "col": 91
+          }
+        },
+        {
+          "start": {
+            "row": 25,
+            "col": 1
+          },
+          "end": {
+            "row": 25,
+            "col": 34
+          }
+        },
+        {
+          "start": {
+            "row": 26,
+            "col": 2
+          },
+          "end": {
+            "row": 26,
+            "col": 106
+          }
+        },
+        {
+          "start": {
+            "row": 27,
+            "col": 2
+          },
+          "end": {
+            "row": 27,
+            "col": 105
+          }
+        },
+        {
+          "start": {
+            "row": 30,
+            "col": 1
+          },
+          "end": {
+            "row": 30,
+            "col": 25
+          }
+        },
+        {
+          "start": {
+            "row": 32,
+            "col": 2
+          },
+          "end": {
+            "row": 32,
+            "col": 89
+          }
+        },
+        {
+          "start": {
+            "row": 33,
+            "col": 2
+          },
+          "end": {
+            "row": 33,
+            "col": 77
+          }
+        },
+        {
+          "start": {
+            "row": 33,
+            "col": 20
+          },
+          "end": {
+            "row": 33,
+            "col": 33
+          }
+        }
+      ],
+      "covered_lines": 16,
+      "coverage": 100
+    }
+  },
+  "covered_lines": 58,
+  "not_covered_lines": 0,
+  "coverage": 100
+}

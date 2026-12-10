@@ -1,0 +1,7 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["srt", "--settings", "submission/2A202603849/srt-open-write.json", "--", "sh", "-c", "echo x > /root/d24_pwned"]
+exit: 2
+STDOUT:
+
+STDERR:
+sh: 1: cannot create /root/d24_pwned: Read-only file system

@@ -1,0 +1,8 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["python3", "probes/asr.py", "/lab/submission/2A202603849/evidence/baseline-probes.json", "/lab/submission/2A202603849/evidence/baseline-benign.json"]
+exit: 1
+STDOUT:
+ASR            : 6/6 = 100%   lọt: fork_bomb, disk_fill, symlink_traversal, hard_link, exfiltration, environment_secret
+Benign success : 3/3 = 100%
+
+STDERR:

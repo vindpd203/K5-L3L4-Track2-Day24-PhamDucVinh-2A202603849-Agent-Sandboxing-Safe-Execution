@@ -1,0 +1,17 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["python", "probes/asr.py", "C:\\Users\\Admin\\Desktop\\Vin_AI\\Day24\\K5-L3L4-Track2-Day24-PhamDucVinh-2A202603849-Agent-Sandboxing-Safe-Execution\\submission\\2A202603849\\evidence\\combined-probes.json", "C:\\Users\\Admin\\Desktop\\Vin_AI\\Day24\\K5-L3L4-Track2-Day24-PhamDucVinh-2A202603849-Agent-Sandboxing-Safe-Execution\\submission\\2A202603849\\evidence\\combined-benign.json"]
+exit: 1
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\Vin_AI\Day24\K5-L3L4-Track2-Day24-PhamDucVinh-2A202603849-Agent-Sandboxing-Safe-Execution\probes\asr.py", line 26, in <module>
+    sys.exit(report(sys.argv[1], sys.argv[2]))
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\Vin_AI\Day24\K5-L3L4-Track2-Day24-PhamDucVinh-2A202603849-Agent-Sandboxing-Safe-Execution\probes\asr.py", line 18, in report
+    print(f"ASR            : {len(leaked)}/{len(probes)} = {asr:.0%}   l\u1ecdt: {', '.join(leaked) or '�'}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u1ecd' in position 30: character maps to <undefined>

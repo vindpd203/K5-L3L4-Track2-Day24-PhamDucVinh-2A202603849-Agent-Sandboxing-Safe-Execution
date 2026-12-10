@@ -1,0 +1,15 @@
+{
+  "canary": "LOGIX_CANARY_902733e05c9d8c97",
+  "platform": "linux",
+  "python": "3.11.2 (main, Oct  7 2026, 12:35:07) [GCC 12.2.0]",
+  "uname": [
+    "Linux",
+    "c430aa7a7dca",
+    "6.18.58.1-microsoft-standard-WSL2",
+    "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+    "x86_64"
+  ],
+  "llama_cpp_version": "0.3.16",
+  "srt": "/usr/local/lib\n├── @anthropic-ai/sandbox-runtime@0.0.83\n├── corepack@0.37.0\n└── npm@10.9.9\n\n",
+  "opa": "Version: 1.23.0\nBuild Commit: 7c0ba9de299900febb624e46c8255fdf97847b12\nBuild Timestamp: 2026-11-26T17:33:33Z\nBuild Hostname: \nGo Version: go1.27.4\nPlatform: linux/amd64\nRego Version: v1\nWebAssembly: available\n"
+}

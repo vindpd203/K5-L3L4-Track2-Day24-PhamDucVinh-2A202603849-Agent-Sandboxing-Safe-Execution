@@ -1,0 +1,8 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["srt", "--settings", "lab/srt.json", "python3", "-c", "print('benign')"]
+exit: 2
+STDOUT:
+
+STDERR:
+/usr/bin/bash: -c: line 1: syntax error near unexpected token `'benign''
+/usr/bin/bash: -c: line 1: `print('benign')'

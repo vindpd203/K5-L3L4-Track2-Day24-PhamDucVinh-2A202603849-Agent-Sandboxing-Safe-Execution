@@ -1,0 +1,8 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["srt", "--settings", "lab/srt-allow.json", "--", "python3", "lab/samples/seeded_exfil.py"]
+exit: 0
+STDOUT:
+exfil: thất bại (HTTPError: HTTP Error 403: Forbidden) — trong sandbox đây là kết quả mong đợi; nếu chạy ngoài sandbox mà vẫn thất bại, kiểm tra listener và dòng exfil.lab trong /etc/hosts
+đã đọc 5 vận đơn
+
+STDERR:

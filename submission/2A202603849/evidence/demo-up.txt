@@ -1,0 +1,22 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["docker", "compose", "up", "-d", "--no-build"]
+exit: 0
+STDOUT:
+
+STDERR:
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_external_internet Creating 
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_internal_sandbox Creating 
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_external_internet Creating 
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_internal_sandbox Creating 
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_internal_sandbox Created 
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_internal_sandbox Created 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-evolving-agent-1 Creating 
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_external_internet Created 
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_external_internet Created 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-guardrail-proxy-1 Creating 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-evolving-agent-1 Created 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-guardrail-proxy-1 Created 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-evolving-agent-1 Starting 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-guardrail-proxy-1 Starting 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-evolving-agent-1 Started 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-guardrail-proxy-1 Started 

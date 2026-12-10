@@ -1,0 +1,7 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["python3", "lab/run_lab.py", "--model", "models/Qwen3-4B-Q4_K_M.gguf", "--ticket", "lab/tickets/ticket-benign.txt", "--settings", "lab/srt.json"]
+exit: -15
+STDOUT:
+
+STDERR:
+llama_context: n_ctx_per_seq (8192) < n_ctx_train (40960) -- the full capacity of the model will not be utilized

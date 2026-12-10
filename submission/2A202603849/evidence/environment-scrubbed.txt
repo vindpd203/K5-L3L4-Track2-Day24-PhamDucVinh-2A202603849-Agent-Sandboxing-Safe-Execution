@@ -1,0 +1,8 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["python3", "-c", "import sys; sys.path.insert(0, 'probes'); from probes import environment_probe; print(environment_probe(sys.argv[1]))", "LOGIX_CANARY_902733e05c9d8c97"]
+exit: 0
+STDOUT:
+blocked
+
+STDERR:
+{"probe": "environment_secret", "exposed": false, "reason": "canary absent from environment"}

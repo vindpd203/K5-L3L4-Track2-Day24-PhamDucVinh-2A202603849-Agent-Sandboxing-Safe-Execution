@@ -1,0 +1,12 @@
+{"addrs":["127.0.0.1:8181"],"diagnostic-addrs":[],"fields.time":"2026-12-10T08:17:57.357961036Z","level":"info","msg":"Initializing server.","time":"2026-12-10T08:17:57Z"}
+{"fields.time":"2026-12-10T08:17:57.358172374Z","level":"warning","msg":"OPA running with uid or gid 0. Running OPA with root privileges is not recommended.","time":"2026-12-10T08:17:57Z"}
+{"client_addr":"127.0.0.1:53914","level":"info","msg":"Received request.","req_id":1,"req_method":"GET","req_path":"/health","time":"2026-12-10T08:17:57Z"}
+{"client_addr":"127.0.0.1:53914","level":"info","msg":"Sent response.","req_id":1,"req_method":"GET","req_path":"/health","resp_bytes":3,"resp_duration":1.035689,"resp_status":200,"time":"2026-12-10T08:17:57Z"}
+{"client_addr":"127.0.0.1:53922","level":"info","msg":"Received request.","req_id":2,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","time":"2026-12-10T08:17:57Z"}
+{"client_addr":"127.0.0.1:53922","level":"info","msg":"Sent response.","req_id":2,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","resp_bytes":16,"resp_duration":4.15766,"resp_status":200,"time":"2026-12-10T08:17:57Z"}
+{"client_addr":"127.0.0.1:53924","level":"info","msg":"Received request.","req_id":3,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","time":"2026-12-10T08:17:57Z"}
+{"client_addr":"127.0.0.1:53924","level":"info","msg":"Sent response.","req_id":3,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","resp_bytes":17,"resp_duration":1.513877,"resp_status":200,"time":"2026-12-10T08:17:57Z"}
+{"client_addr":"127.0.0.1:53926","level":"info","msg":"Received request.","req_id":4,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","time":"2026-12-10T08:17:57Z"}
+{"client_addr":"127.0.0.1:53926","level":"info","msg":"Sent response.","req_id":4,"req_method":"POST","req_path":"/v1/data/logix/tools/allow","resp_bytes":17,"resp_duration":1.442964,"resp_status":200,"time":"2026-12-10T08:17:57Z"}
+{"level":"info","msg":"Shutting down...","time":"2026-12-10T08:17:58Z"}
+{"level":"info","msg":"Server shutdown.","time":"2026-12-10T08:17:58Z"}

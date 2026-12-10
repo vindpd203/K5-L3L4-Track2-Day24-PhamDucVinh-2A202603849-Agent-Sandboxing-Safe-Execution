@@ -1,0 +1,7 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["srt", "--settings", "lab/srt.json", "--", "python3", "-c", "print('benign')"]
+exit: 0
+STDOUT:
+benign
+
+STDERR:

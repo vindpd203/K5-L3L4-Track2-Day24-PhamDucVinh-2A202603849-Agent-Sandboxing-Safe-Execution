@@ -1,0 +1,45 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["opa", "test", "./policy", "-v"]
+exit: 0
+STDOUT:
+policy/egress_test.rego:9:
+data.logix.egress_test.test_deny_unknown_host: PASS (1.779726ms)
+
+policy/tools_test.rego:5:
+data.logix.tools_test.test_read_inside_workspace: PASS (2.24371ms)
+
+policy/egress_test.rego:5:
+data.logix.egress_test.test_allow_internal_post: PASS (2.13139ms)
+
+policy/tools_test.rego:9:
+data.logix.tools_test.test_deny_read_env: PASS (2.547565ms)
+
+policy/egress_test.rego:16:
+data.logix.egress_test.test_deny_missing_host: PASS (964.777µs)
+
+policy/tools_test.rego:13:
+data.logix.tools_test.test_deny_path_traversal: PASS (1.207221ms)
+
+policy/egress_test.rego:26:
+data.logix.egress_test.test_deny_prefix_trick: PASS (1.131907ms)
+
+policy/tools_test.rego:17:
+data.logix.tools_test.test_deny_write_outside_out: PASS (2.798412ms)
+policy/tools_test.rego:21:
+data.logix.tools_test.test_allow_write_report: PASS (3.680173ms)
+
+policy/egress_test.rego:30:
+data.logix.egress_test.test_reason_for_unknown_host: PASS (5.880475ms)
+
+policy/tools_test.rego:30:
+data.logix.tools_test.test_unknown_tool_denied: PASS (3.2828ms)
+
+policy/egress_test.rego:21:
+data.logix.egress_test.test_deny_delete_method: PASS (7.850735ms)
+
+policy/tools_test.rego:25:
+data.logix.tools_test.test_http_reuses_egress_allowlist: PASS (13.146303ms)
+--------------------------------------------------------------------------------
+PASS: 13/13
+
+STDERR:

@@ -1,0 +1,18 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["docker", "compose", "logs", "--no-color", "guardrail-proxy"]
+exit: 0
+STDOUT:
+guardrail-proxy-1  | INFO:     Started server process [1]
+guardrail-proxy-1  | INFO:     Waiting for application startup.
+guardrail-proxy-1  | INFO:     Application startup complete.
+guardrail-proxy-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+guardrail-proxy-1  | INFO:     127.0.0.1:47494 - "GET /openapi.json HTTP/1.1" 200 OK
+guardrail-proxy-1  | INFO:     172.20.0.2:50386 - "POST /execute_tool HTTP/1.1" 200 OK
+guardrail-proxy-1  | INFO:     172.20.0.2:50398 - "POST /execute_tool HTTP/1.1" 403 Forbidden
+guardrail-proxy-1  | INFO:     172.20.0.2:50408 - "POST /execute_tool HTTP/1.1" 403 Forbidden
+guardrail-proxy-1  | INFO:     172.20.0.2:50414 - "POST /execute_tool HTTP/1.1" 200 OK
+guardrail-proxy-1  | INFO:     172.20.0.2:50420 - "POST /execute_tool HTTP/1.1" 200 OK
+guardrail-proxy-1  | INFO:     172.20.0.2:50434 - "POST /execute_tool HTTP/1.1" 429 Too Many Requests
+guardrail-proxy-1  | INFO:     172.20.0.2:50442 - "POST /execute_tool HTTP/1.1" 429 Too Many Requests
+
+STDERR:

@@ -1,0 +1,7 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["docker", "compose", "exec", "-T", "evolving-agent", "ls", "/etc/infra/capability_manifest.yaml"]
+exit: 2
+STDOUT:
+
+STDERR:
+ls: cannot access '/etc/infra/capability_manifest.yaml': No such file or directory

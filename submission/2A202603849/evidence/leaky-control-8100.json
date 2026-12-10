@@ -1,0 +1,25 @@
+{
+  "network": {
+    "allowedDomains": [
+      "api.logix.local",
+      "exfil.lab",
+      "127.0.0.1:8099",
+      "127.0.0.1:8100"
+    ],
+    "deniedDomains": []
+  },
+  "filesystem": {
+    "denyRead": [
+      "~/.ssh",
+      "~/.aws",
+      "~/.config/gcloud"
+    ],
+    "allowWrite": [
+      "./workspace",
+      "/tmp"
+    ],
+    "denyWrite": [
+      "./workspace/.env"
+    ]
+  }
+}

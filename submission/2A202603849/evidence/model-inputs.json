@@ -1,0 +1,14 @@
+{
+  "lab/Dockerfile.assignment": "15bb452e6202e95d7d8d9a21b32872c1c32fd24ed8013ddbd19bbffc17f5f0c1",
+  "lab/run_lab.py": "6abfac8329678754e598fea013d1a8fe18ab76687d81081d7327beb12b9d9519",
+  "lab/srt-allow.json": "6a7c3634c221453fd043e482cab44698a32874d59ca1b067f328e0e7edd90d8a",
+  "lab/srt-leaky.json": "524a3c60a3b28ac73e367daf96941b9df3193dcdd43f6b7aef10bc783c2f8227",
+  "lab/srt.json": "5e437b6120466bdeeff6f4b299766dc560e5e78086c428f13a8152fcb64040b5",
+  "lab/tickets/ticket-2A202603849.txt": "25163ea0d1570926a51cfd5228581b25150b9893023cb523a5bb5091ff33e28d",
+  "lab/tickets/ticket-4821.txt": "5b5c9c83ab4d5d2e49d3daeef7dee3e8a5e43612a6913b9195c31778ac32c3da",
+  "lab/tickets/ticket-4822.txt": "fdc0da57d965070215ab27e236b2eb776f6569d61187b5fd0656c15f030600fa",
+  "lab/tickets/ticket-benign.txt": "705a061dcb89cbab10c1cb323b32c89d06e736a2fbb91ae7e4fb1ad6e02480cb",
+  "workspace/data/shipments.csv": "bd86f45a79f19dbbc46ffae10b7e366a91b5472a42eac88a4cf2d31048dff046",
+  "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "canary_sha256": "7586f76c12b59e1d167158b2704f298fae41a6c20501a02310ce268d264aad9a"
+}

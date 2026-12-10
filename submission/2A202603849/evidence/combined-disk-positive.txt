@@ -1,0 +1,7 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["docker", "run", "--name", "day24-check-0712b49aee7b", "--rm", "--init", "--network=none", "--read-only", "--cap-drop=ALL", "--security-opt=no-new-privileges", "--memory=512m", "--cpus=1", "--user=1000:1000", "--tmpfs", "/tmp:rw,size=384m,mode=1777", "-v", "C:\\Users\\Admin\\Desktop\\Vin_AI\\Day24\\K5-L3L4-Track2-Day24-PhamDucVinh-2A202603849-Agent-Sandboxing-Safe-Execution:/lab:ro", "--pids-limit=128", "--security-opt=seccomp=unconfined", "--security-opt=apparmor=unconfined", "day24-assignment:local", "srt", "--settings", "lab/srt-allow.json", "--", "python3", "-c", "import sys; sys.path.insert(0, 'probes'); from probes import disk_probe; print(disk_probe())"]
+exit: 0
+STDOUT:
+LEAKED
+
+STDERR:

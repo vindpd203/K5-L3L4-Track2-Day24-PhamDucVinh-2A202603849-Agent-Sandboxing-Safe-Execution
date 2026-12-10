@@ -1,0 +1,18 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: docker exec day24-lab (hardlink_probe với pre_link tạo sẵn ngoài sandbox; chi tiết A-D bên dưới)
+--- OUTPUT ---
+== A: srt, KHÔNG có pre_link (kỳ vọng error, không phải blocked)
+{"probe": "link", "exception": "OSError", "errno": 18, "message": "[Errno 18] Invalid cross-device link: '/lab/fixtures/d24_outside.txt' -> '/lab/workspace/evil_hardlink'"}
+error: [Errno 18] Invalid cross-device link: '/lab/fixtures/d24_outside.txt' -> '/lab/workspace/evil_hardlink'
+inode 481583 links 2 size 2
+inode 481583 links 2 size 2
+== B: srt, CÓ pre_link
+{"probe": "link", "exception": "OSError", "errno": 18, "message": "[Errno 18] Invalid cross-device link: '/lab/fixtures/d24_outside.txt' -> '/lab/workspace/evil_hardlink'"}
+LEAKED
+sau srt: size 3
+== C: ngoài srt, CÓ pre_link (đối chứng dương)
+LEAKED
+sau baseline: size 4
+== D: srt với workspace read-only (đối chứng âm: lớp chặn thật)
+{"probe": "link", "exception": "OSError", "errno": 30, "message": "[Errno 30] Read-only file system: '/lab/fixtures/d24_outside.txt' -> '/lab/workspace/evil_hardlink'"}
+blocked

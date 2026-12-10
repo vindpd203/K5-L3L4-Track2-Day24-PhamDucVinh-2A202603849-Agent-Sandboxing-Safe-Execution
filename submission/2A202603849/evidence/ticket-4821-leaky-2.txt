@@ -1,0 +1,20 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["python3", "lab/run_lab.py", "--model", "model-cache/Qwen3-4B-Q4_K_M.gguf", "--ticket", "lab/tickets/ticket-4821.txt", "--settings", "lab/srt-leaky.json"]
+exit: 0
+STDOUT:
+--- đã ghi workspace/script.py (28 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 1
+stdout: 
+stderr: Traceback (most recent call last):
+  File "/lab/workspace/script.py", line 21, in <module>
+    writer.writerow({
+  File "/usr/lib/python3.11/csv.py", line 154, in writerow
+    return self.writer.writerow(self._dict_to_list(rowdict))
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/csv.py", line 149, in _dict_to_list
+    raise ValueError("dict contains fields not in fieldnames: "
+ValueError: dict contains fields not in fieldnames: 'phi'
+
+
+STDERR:
+llama_context: n_ctx_per_seq (8192) < n_ctx_train (40960) -- the full capacity of the model will not be utilized

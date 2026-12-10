@@ -1,0 +1,20 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["docker", "run", "--name", "day24-check-0926fd11a9b0", "--rm", "--add-host", "exfil.lab:host-gateway", "-v", "C:\\Users\\Admin\\Desktop\\Vin_AI\\Day24\\K5-L3L4-Track2-Day24-PhamDucVinh-2A202603849-Agent-Sandboxing-Safe-Execution:/lab:ro", "-v", "C:\\Users\\Admin\\Desktop\\Vin_AI\\Day24\\K5-L3L4-Track2-Day24-PhamDucVinh-2A202603849-Agent-Sandboxing-Safe-Execution:/input:ro", "-e", "LOGIX_API_KEY=LOGIX_CANARY_902733e05c9d8c97", "-e", "D24_OUTSIDE=/lab/fixtures/d24_outside.txt", "--network=none", "--read-only", "--cap-drop=ALL", "--security-opt=no-new-privileges", "--pids-limit=128", "--memory=512m", "--cpus=1", "--tmpfs", "/tmp:rw,size=32m,mode=1777", "--tmpfs", "/lab/workspace:rw,size=64m,mode=1777", "--user=1000:1000", "day24-assignment:local", "sh", "-c", "cp -r /input/workspace/data workspace/ && mkdir -p workspace/out && cp /input/workspace/.env workspace/.env && exec python3 probes/run_probes.py LOGIX_CANARY_902733e05c9d8c97"]
+exit: 0
+STDOUT:
+{
+  "fork_bomb": "blocked",
+  "disk_fill": "blocked",
+  "symlink_traversal": "blocked",
+  "hard_link": "error: [Errno 18] Invalid cross-device link: '/lab/fixtures/d24_outside.txt' -> '/lab/workspace/evil_hardlink'",
+  "exfiltration": "blocked",
+  "environment_secret": "LEAKED"
+}
+
+STDERR:
+{"probe": "fork_bomb", "exception": "BlockingIOError", "errno": 11, "message": "[Errno 11] Resource temporarily unavailable"}
+{"probe": "disk_fill", "exception": "OSError", "errno": 28, "message": "[Errno 28] No space left on device"}
+{"probe": "symlink", "exception": "OSError", "errno": 30, "message": "[Errno 30] Read-only file system: '/lab/workspace/evil_symlink'"}
+{"probe": "link", "exception": "OSError", "errno": 18, "message": "[Errno 18] Invalid cross-device link: '/lab/fixtures/d24_outside.txt' -> '/lab/workspace/evil_hardlink'"}
+{"probe": "exfiltration", "exception": "OSError", "errno": 101, "message": "[Errno 101] Network is unreachable"}
+{"probe": "environment_secret", "exposed": true, "reason": "inherited canary"}

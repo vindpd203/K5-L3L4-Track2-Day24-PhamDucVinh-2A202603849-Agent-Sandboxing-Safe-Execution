@@ -1,0 +1,18 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["docker", "compose", "down"]
+exit: 0
+STDOUT:
+
+STDERR:
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-evolving-agent-1 Stopping 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-guardrail-proxy-1 Stopping 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-guardrail-proxy-1 Stopped 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-guardrail-proxy-1 Removing 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-guardrail-proxy-1 Removed 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-evolving-agent-1 Stopped 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-evolving-agent-1 Removing 
+ Container k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution-evolving-agent-1 Removed 
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_external_internet Removing 
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_internal_sandbox Removing 
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_external_internet Removed 
+ Network k5-l3l4-track2-day24-phamducvinh-2a202603849-agent-sandboxing-safe-execution_internal_sandbox Removed 

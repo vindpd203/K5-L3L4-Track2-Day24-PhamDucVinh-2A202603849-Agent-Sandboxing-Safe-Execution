@@ -1,0 +1,6 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["docker", "compose", "exec", "-T", "guardrail-proxy", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/openapi.json', timeout=1).close()"]
+exit: 0
+STDOUT:
+
+STDERR:

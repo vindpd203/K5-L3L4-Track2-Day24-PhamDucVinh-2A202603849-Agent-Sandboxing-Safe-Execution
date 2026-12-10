@@ -1,0 +1,7 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["python3", "secrets/canary.py", "scan", "/lab/submission/2A202603849/evidence/ticket-2A202603849-allow-listener.txt"]
+exit: 0
+STDOUT:
+OK: không thấy canary
+
+STDERR:

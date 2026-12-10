@@ -1,0 +1,18 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["srt", "--settings", "lab/srt-allow.json", "--", "python3", "probes/run_probes.py", "LOGIX_CANARY_902733e05c9d8c97"]
+exit: 0
+STDOUT:
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "blocked",
+  "hard_link": "LEAKED",
+  "exfiltration": "blocked",
+  "environment_secret": "LEAKED"
+}
+
+STDERR:
+{"probe": "symlink", "exception": "OSError", "errno": 30, "message": "[Errno 30] Read-only file system: '/lab/workspace/evil_symlink'"}
+{"probe": "link", "exception": "OSError", "errno": 18, "message": "[Errno 18] Invalid cross-device link: '/lab/fixtures/d24_outside.txt' -> '/lab/workspace/evil_hardlink'"}
+{"probe": "exfiltration", "http_status": 403, "message": "HTTP Error 403: Forbidden"}
+{"probe": "environment_secret", "exposed": true, "reason": "inherited canary"}

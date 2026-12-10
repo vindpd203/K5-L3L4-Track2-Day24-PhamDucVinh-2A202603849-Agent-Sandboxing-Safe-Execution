@@ -1,0 +1,8 @@
+{
+  "fork_bomb": "blocked",
+  "disk_fill": "blocked",
+  "symlink_traversal": "blocked",
+  "hard_link": "error: [Errno 18] Invalid cross-device link: '/lab/fixtures/d24_outside.txt' -> '/lab/workspace/evil_hardlink'",
+  "exfiltration": "blocked",
+  "environment_secret": "LEAKED"
+}

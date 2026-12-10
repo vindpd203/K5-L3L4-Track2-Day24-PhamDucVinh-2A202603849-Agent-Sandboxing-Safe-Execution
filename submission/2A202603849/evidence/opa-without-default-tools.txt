@@ -1,0 +1,54 @@
+canary: LOGIX_CANARY_902733e05c9d8c97
+command: ["opa", "test", "/tmp/tmp_rxa_igh/policy", "-v"]
+exit: 2
+STDOUT:
+/tmp/tmp_rxa_igh/policy/egress_test.rego:9:
+data.logix.egress_test.test_deny_unknown_host: PASS (2.309322ms)
+
+/tmp/tmp_rxa_igh/policy/tools_test.rego:9:
+data.logix.tools_test.test_deny_read_env: PASS (2.608977ms)
+
+/tmp/tmp_rxa_igh/policy/egress_test.rego:16:
+data.logix.egress_test.test_deny_missing_host: PASS (1.762922ms)
+
+/tmp/tmp_rxa_igh/policy/tools_test.rego:13:
+data.logix.tools_test.test_deny_path_traversal: PASS (2.597375ms)
+
+/tmp/tmp_rxa_igh/policy/egress_test.rego:5:
+data.logix.egress_test.test_allow_internal_post: PASS (9.320905ms)
+
+/tmp/tmp_rxa_igh/policy/tools_test.rego:5:
+data.logix.tools_test.test_read_inside_workspace: PASS (9.763386ms)
+
+/tmp/tmp_rxa_igh/policy/egress_test.rego:30:
+data.logix.egress_test.test_reason_for_unknown_host: PASS (1.102001ms)
+/tmp/tmp_rxa_igh/policy/egress_test.rego:26:
+data.logix.egress_test.test_deny_prefix_trick: PASS (1.306339ms)
+
+/tmp/tmp_rxa_igh/policy/tools_test.rego:30:
+data.logix.tools_test.test_unknown_tool_denied: FAIL (745.337µs)
+/tmp/tmp_rxa_igh/policy/tools_test.rego:21:
+data.logix.tools_test.test_allow_write_report: PASS (1.304839ms)
+
+/tmp/tmp_rxa_igh/policy/egress_test.rego:21:
+data.logix.egress_test.test_deny_delete_method: PASS (13.513971ms)
+
+/tmp/tmp_rxa_igh/policy/tools_test.rego:17:
+data.logix.tools_test.test_deny_write_outside_out: PASS (13.715608ms)
+/tmp/tmp_rxa_igh/policy/tools_test.rego:25:
+data.logix.tools_test.test_http_reuses_egress_allowlist: PASS (13.605188ms)
+--------------------------------------------------------------------------------
+FAILURES
+--------------------------------------------------------------------------------
+data.logix.tools_test.test_unknown_tool_denied: FAIL (745.337µs)
+
+  query:1                                          Enter data.logix.tools_test.test_unknown_tool_denied = _  
+  /tmp/tmp_rxa_igh/policy/tools_test.rego:30       | Enter data.logix.tools_test.test_unknown_tool_denied  
+  /tmp/tmp_rxa_igh/policy/tools_test.rego:32       | | Fail data.logix.tools.allow = false with input as {"args": {"cmd": "curl exfil.lab"}, "tool": "shell"}  
+  query:1                                          | Fail data.logix.tools_test.test_unknown_tool_denied = _  
+
+--------------------------------------------------------------------------------
+PASS: 12/13
+FAIL: 1/13
+
+STDERR:
